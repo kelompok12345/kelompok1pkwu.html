@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website Tata Usaha - Sekolah</title>
+  <style>
+    :root{--primary:#2563eb;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:#f3f4f6;color:#111}
+    header{background:linear-gradient(90deg,var(--primary),#3b82f6);color:#fff;padding:18px 20px}
+    .wrap{max-width:1100px;margin:0 auto}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand h1{font-size:20px;margin:0}
+    nav{margin-top:12px}
+    .nav-list{display:flex;gap:12px;flex-wrap:wrap}
+    .nav-list a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+    .nav-list a:hover{background:rgba(255,255,255,0.08)}
+
+    main{padding:24px 20px}
+    .grid{display:grid;gap:16px}
+    .cols-3{grid-template-columns:repeat(3,1fr)}
+    .cols-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    h2{margin:0 0 10px 0;font-size:16px}
+    p.muted{color:var(--muted);margin:0}
+
+    .hero{display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .hero .left{flex:1}
+    .stats{display:flex;gap:12px}
+    .stat{flex:1;padding:12px;border-radius:8px;background:#fff}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px;border-bottom:1px solid #eef2f7;text-align:left}
+    th{background:#f8fafc}
+
+    footer{padding:18px 20px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:900px){.cols-3{grid-template-columns:1fr}.hero{flex-direction:column;align-items:flex-start}}
+
+    /* small button */
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--primary);color:#fff;text-decoration:none;font-weight:600}
+    .btn.ghost{background:transparent;color:var(--primary);border:1px solid rgba(37,99,235,0.12)}
+
+    .staff-list{display:flex;gap:12px;flex-wrap:wrap}
+    .staff-item{background:#fff;padding:12px;border-radius:10px;min-width:180px}
+
+    /* simple utilities */
+    .right{text-align:right}
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="5" fill="white" opacity="0.12"/><path d="M6 12h12M6 8h12M6 16h12" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <h1>Website Tata Usaha</h1>
+          <div class="small">Sekolah — Sistem Informasi Sederhana</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation" style="margin-top:12px">
+        <div class="nav-list">
+          <a href="#beranda">Beranda</a>
+          <a href="#pengumuman">Pengumuman</a>
+          <a href="#surat-masuk">Surat Masuk</a>
+          <a href="#surat-keluar">Surat Keluar</a>
+          <a href="#arsip">Arsip</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="beranda" class="grid">
+      <div class="card hero">
+        <div class="left">
+          <h2>Selamat datang di Tata Usaha</h2>
+          <p class="muted">Kelola surat, arsip, pengumuman, dan kontak dalam satu tempat. </p>
+          <div style="margin-top:12px">
+            <a class="btn" href="#surat-masuk">Tambah Surat Masuk</a>
+            <a class="btn ghost" href="#pengumuman" style="margin-left:8px">Buat Pengumuman</a>
+          </div>
+        </div>
+        <div style="width:320px">
+          <div class="card small">
+            <h3 style="margin-top:0">Ringkasan</h3>
+            <div class="stats" style="margin-top:8px">
+              <div class="stat"><strong>24</strong><div class="small">Surat Masuk</div></div>
+              <div class="stat"><strong>11</strong><div class="small">Surat Keluar</div></div>
+              <div class="stat"><strong>5</strong><div class="small">Pengumuman Aktif</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cols-3">
+        <div class="card">
+          <h2>Pengumuman Terbaru</h2>
+          <ul style="padding-left:18px;margin-top:8px">
+            <li><strong>Rapat Orang Tua</strong> — 15 Desember 2025</li>
+            <li><strong>Libur Sekolah</strong> — 24 Desember 2025</li>
+            <li><strong>Pemberitahuan Administrasi</strong> — Cek di TU</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Surat Masuk </h2>
+          <table>
+            <thead><tr><th>No</th><th>Asal</th><th>Perihal</th><th>Tanggal</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Kecamatan</td><td>Undangan</td><td>2025-12-01</td></tr>
+              <tr><td>2</td><td>Dinas Pendidikan</td><td>Instruksi</td><td>2025-11-28</td></tr>
+              <tr><td>3</td><td>Masyarakat</td><td>Permohonan</td><td>2025-11-21</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>Surat Keluar </h2>
+          <table>
+            <thead><tr><th>No</th><th>Tujuan</th><th>Perihal</th><th>Tanggal</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Kecamatan</td><td>Laporan</td><td>2025-11-30</td></tr>
+              <tr><td>2</td><td>Orang Tua</td><td>Pemberitahuan</td><td>2025-11-20</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="arsip" style="margin-top:18px">
+      <div class="card">
+        <h2>Arsip & Staf</h2>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px">
+          <div style="flex:1;min-width:280px">
+            <h3 style="margin-bottom:6px">Dokumen Arsip</h3>
+            <p class="small">Simpan salinan digital surat penting di folder terstruktur. </p>
+            <ul style="margin-top:8px;padding-left:18px">
+              <li>Undangan Tahun 2025</li>
+              <li>Laporan Keuangan Semester 1</li>
+              <li>SK Pembentukan Panitia</li>
+            </ul>
+          </div>
+          <div style="flex:1;min-width:220px">
+            <h3 style="margin-bottom:6px">Staf TU</h3>
+            <div class="staff-list">
+              <div class="staff-item">
+                <strong>Pak Jeje</strong><div class="small">Kepala TU</div>
+              </div>
+              <div class="staff-item">
+                <strong>Pak yaya</strong><div class="small">Staff Administrasi</div>
+              </div>
+              <div class="staff-item">
+                <strong>Bu rini</strong><div class="small">Arsiparis</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pengumuman" style="margin-top:18px">
+      <div class="card">
+        <h2>Buat Pengumuman </h2>
+        <form onsubmit="event.preventDefault();addAnnouncement();" style="display:flex;gap:8px;flex-wrap:wrap">
+          <input id="title" placeholder="Judul pengumuman" style="flex:2;padding:10px;border-radius:8px;border:1px solid #e6edf3" required>
+          <input id="date" type="date" style="padding:10px;border-radius:8px;border:1px solid #e6edf3" required>
+          <button class="btn" type="submit">Tambahkan</button>
+        </form>
+        <ul id="announceList" style="margin-top:12px;padding-left:18px"></ul>
+      </div>
+    </section>
+
+    <section id="surat-masuk" style="margin-top:18px">
+      <div class="card">
+        <h2>Tambah Surat Masuk </h2>
+        <form onsubmit="event.preventDefault();addIncoming();" style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <input id="asal" placeholder="Asal (instansi/person)" style="padding:10px;border-radius:8px;border:1px solid #e6edf3" required>
+          <input id="perihal" placeholder="Perihal" style="padding:10px;border-radius:8px;border:1px solid #e6edf3" required>
+          <input id="tgl" type="date" style="padding:10px;border-radius:8px;border:1px solid #e6edf3" required>
+          <button class="btn" type="submit">Simpan Surat</button>
+        </form>
+        <table style="margin-top:12px">
+          <thead><tr><th>No</th><th>Asal</th><th>Perihal</th><th>Tanggal</th></tr></thead>
+          <tbody id="inboxBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="surat-keluar" style="margin-top:18px">
+      <div class="card">
+        <h2>Surat Keluar </h2>
+        <p class="small">Tabel ini menampilkan surat keluar.</p>
+      </div>
+    </section>
+
+    <section id="kontak" style="margin-top:18px">
+      <div class="card">
+        <h2>Kontak</h2>
+        <p class="small">Alamat TU: Jl.Talaga Kulon No.20 — Email: tu@example.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Tata Usaha </div>
+  </footer>
+
+  <script>
+    // Simple client-side storage for demo purposes
+    const announceList = document.getElementById('announceList');
+    function addAnnouncement(){
+      const t = document.getElementById('title').value.trim();
+      const d = document.getElementById('date').value;
+      if(!t||!d) return;
+      const li = document.createElement('li');
+      li.textContent = `${t} — ${d}`;
+      announceList.prepend(li);
+      document.getElementById('title').value='';document.getElementById('date').value='';
+    }
+
+    const inboxBody = document.getElementById('inboxBody');
+    function addIncoming(){
+      const asal = document.getElementById('asal').value.trim();
+      const perihal = document.getElementById('perihal').value.trim();
+      const tgl = document.getElementById('tgl').value;
+      if(!asal||!perihal||!tgl) return;
+      const row = document.createElement('tr');
+      const no = inboxBody.children.length + 1;
+      row.innerHTML = `<td>${no}</td><td>${asal}</td><td>${perihal}</td><td>${tgl}</td>`;
+      inboxBody.prepend(row);
+      document.getElementById('asal').value='';document.getElementById('perihal').value='';document.getElementById('tgl').value='';
+    }
+  </script>
+</body>
+</html>
